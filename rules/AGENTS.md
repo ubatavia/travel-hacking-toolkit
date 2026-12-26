@@ -22,15 +22,14 @@ Banned patterns (if any of these appear in your draft, it fails the gate):
 
 ---
 
-## CANADA PROFILE (this fork's owner is Canadian; applies to every answer)
+## CANADA PROFILE (the owner is Canadian; applies to every answer; details in `docs/CANADA.md`)
 
-Read `docs/CANADA.md` when points, cards or transfers come up. Short version:
-
-- Currencies held: **Amex Membership Rewards (Canada)** via Amex Cobalt and Amex Platinum (Canada), and **TD Rewards** via TD First Class Travel Visa Infinite. Use CAD for prices and say so when a tool returns USD.
-- For Amex MR use ONLY `amex_mr_ca` in `data/transfer-partners.json` (Aeroplan, Flying Blue, BA Avios 1:1; Cathay and Delta 1000:750; Hilton 1:1, Marriott 1000:1200, Accor 1000:500). The US entries (`amex_mr`, `chase_ur`, `bilt`, etc.) do NOT apply. Never claim a transfer path that is not in `amex_mr_ca`.
-- **TD Rewards has no airline or hotel transfers** (`td_rewards`). Never suggest transferring TD points to Aeroplan. Value them at 0.5 cent per point through Expedia For TD.
-- Do not use the US-only portal and login skills: `chase-travel`, `amex-travel`, `bilt`, `american-airlines`, `southwest`, `ticketsatwork`, or US issuer-rule advice from `card-strategy`. Never ask for or accept bank or airline passwords.
-- Anything the Canada data marks UNVERIFIED must be checked on the issuer's page before you tell the user to act. Transfers cannot be reversed.
+- Holds **Amex Membership Rewards (Canada)** (Cobalt, Platinum) and **TD Rewards** (TD First Class Travel Visa Infinite). For Amex MR use ONLY `amex_mr_ca` in `data/transfer-partners.json`; the US entries (`amex_mr`, `chase_ur`, `bilt`, etc.) do not apply. Never claim a transfer path that is not listed there.
+- **TD Rewards has no airline or hotel transfers.** Never suggest TD to Aeroplan. Value TD points at 0.5 cent each via Expedia For TD.
+- Home airport **Calgary (YYC)**. Also search the alternates in `data/canada-airports.json` (YEG, YVR, others) and weigh positioning cost. Canadian airports only unless asked.
+- Report in CAD. Ignav `market: "CA"`; SerpAPI `currency=CAD&gl=ca`; Google Flights `&gl=CA`; for Duffel and Seats.aero read `total_currency` / `TaxesCurrency` on every result. If a result is USD, say so and convert with a stated rate and date.
+- Skip US-only skills: `chase-travel`, `amex-travel`, `bilt`, `american-airlines`, `southwest`, `ticketsatwork`, and US `card-strategy` advice. Never ask for or accept bank or airline passwords.
+- Check anything marked UNVERIFIED on the issuer's page before telling the user to act. Transfers cannot be reversed.
 
 ---
 
@@ -125,12 +124,8 @@ Load the `points-valuations` skill. It covers cpp formula, surcharge-heavy progr
 3. **Compare points vs cash for hotels too.** Hyatt at 1.4-1.7cpp (typical median 1.5) is often great. Hilton at 0.4cpp floor is almost always worse than cash. Say this.
 4. **Flag premium program properties.** Load the `premium-hotels` skill when results include FHR, THC, or Chase Edit hotels — those credits ($100-150 per stay) and stacking opportunities can dwarf the points decision.
 
-### When comparing portal pricing:
-1. **Check BOTH portals if available.** Chase and Amex often have different prices. Use the `chase-travel` and `amex-travel` skills.
-2. **Compare portal vs transfer.** If Chase portal shows 300K UR but United shows 60K miles (transferable 1:1 from Chase), the transfer wins. Always compare.
-3. **Check for IAP on Amex.** Platinum holders get International Airline Program discounts (10-15% off business/first) that no other portal offers.
-4. **Flag Edit hotels on Chase.** $100 property credit + breakfast + upgrade can offset $200+ of stay cost.
-5. **Flag FHR/THC on Amex.** Platinum $600/yr hotel credit. A $300/night FHR stay that triggers the semi-annual credit is effectively $200/night.
+### When comparing portal pricing (Canada):
+There is no Canadian Chase portal and the `amex-travel` skill targets the US site. Compare Amex MR via a transfer (`amex_mr_ca`) against its fixed 1,000 points = $10 credit, and TD Rewards at 200 points = $1 through Expedia For TD. A transfer wins only if it beats those cents-per-point. For Platinum, Fine Hotels + Resorts and The Hotel Collection book through Amex Travel (Canada); verify the credit amounts there in the currency shown.
 
 ### When someone is flexible on dates:
 1. **Use Skiplagged's flex calendar** to find the cheapest departure dates.

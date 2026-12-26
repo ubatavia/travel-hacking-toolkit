@@ -6,6 +6,8 @@ summary: Fast REST API cash prices. Market selection for arbitrage.
 api_key: Ignav (1,000 free)
 ---
 
+> **Canada:** set `"market": "CA"`. Ignav's markets page lists CA = Canada = CAD but says the market "usually" returns that currency, so read `price.currency` on every result. `max_price` is in the market's currency. The default is US/USD.
+
 # Flight Search via Ignav API
 
 Fast REST API flight search at `https://ignav.com`. Returns structured JSON with prices, itineraries, and booking links. 1,000 free requests, no rate limit.

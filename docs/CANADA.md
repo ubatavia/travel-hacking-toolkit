@@ -62,14 +62,39 @@ These are left in the repo to keep merging with upstream easy. The agent instruc
 
 `seats-aero` (Aeroplan, Flying Blue, Avios, Delta and the other programs you can reach), `duffel`, `ignav`, `awardwallet`, the no-key MCP servers (Skiplagged, Kiwi, Trivago, Ferryhopper, Airbnb), `alliances`, `cabin-codes`, `stopovers`, `round-the-world`, `award-sweet-spots`, `avios`, `flying-blue`.
 
-## Still US or USD flavoured (verify, not yet converted)
+## Calgary home airport and other Canadian airports
 
-- `data/points-valuations.json` market valuations are USD cents from US sources. Only the `amex_membership_rewards_ca` and `td_rewards` entries use official fixed Canadian redemption rates.
-- Duffel and Ignav sample outputs are shown in USD. Whether a search returns CAD depends on the API request; UNVERIFIED here. Convert prices yourself and say which currency you used.
-- `seats-aero` `max_fees` is in USD cents. The `transfer_partners` filter uses US card codes (such as `chaseus`, `amexus`); there is no verified Canadian code, so leave that filter off and check reachability against `amex_mr_ca` yourself.
-- Transfer bonus data (`data/transfer-bonuses.json`) is from US programs. Amex Canada bonuses are not covered. Check Amex Canada's offers page.
-- Hotel award data for Hilton, Marriott and Accor is program-level and applies to Canadians, but Amex Canada ratios above override the US ones.
+Home: **YYC**. The searchable alternates, with straight-line distance from YYC (not driving distance), are in `data/canada-airports.json`: YEG about 246 km, YXC about 209 km, YLW about 400 km, YVR about 686 km, then Prairie and eastern gateways (YYZ, YUL, YOW and others). The agent searches YYC first, then YEG and YVR, and adds others when the destination or price gap justifies it.
 
-## Home airports
+A cheaper departure airport only wins if the saving beats the cost and risk of getting there, usually a separate ticket from YYC. The agent should show that comparison in CAD. Cross-border airports (Bellingham, Seattle and others) are listed but off by default.
 
-Your home airport is not recorded in this repo. Tell the agent which airport you depart from (for example YYZ, YVR or YUL) in your first message, or add it to `CLAUDE.local.json`-style local notes that are not committed.
+## Getting CAD: what is verified
+
+| Source | How to get CAD | Status |
+|---|---|---|
+| Ignav | `"market": "CA"`; Ignav's markets page lists CA = Canada = CAD | Documented, but the page says it "usually" returns that currency. Read `price.currency` on each result. |
+| SerpAPI (Google Flights/Hotels) | `currency=CAD` and `gl=ca` | `currency` is documented and CAD is in SerpAPI's currency list. What `gl=ca` changes is not documented. Check the returned currency. |
+| Google Flights (browser skill) | `&gl=CA` | Pattern is from the repo's own skill. Confirm the currency shown on the page. |
+| Duffel | No way found to request CAD | NOT verified: Duffel's docs were not readable. Read `total_currency` on every offer. Needs a key to test. |
+| Seats.aero | Taxes carry a `TaxesCurrency` field | The docs do not say which currency an empty value means, or list Canadian origin airports. Test a YYC search. |
+| Kiwi.com and Skiplagged MCP | Unknown | NOT verified: both endpoints refused a plain documentation fetch. List the tools in a connected client and check for currency or market inputs. |
+| Aeroplan | Points plus CAD taxes and the $39 partner booking fee | Official page; currency of the fee not stated, so confirm at checkout. |
+
+Rule for the agent: report in CAD; if a result is USD, say so and convert with a stated rate and date. Never treat USD as CAD.
+
+## Known US-only content that is now ignored (and why it cannot clash)
+
+- Skills that mandate or recommend US sources (`flight-search-strategy`, `compare-flights`, `lessons-learned`, `trip-planner`, `plan-trip`, `compare-hotels`) now start with a Canada note that overrides them. `CLAUDE.md` says the same, and its US portal-comparison section was replaced.
+- US-only skills stay in the repo (to keep merging with upstream easy) but the agent is told not to use them. Their files still contain US text such as Southwest and Chase examples. That text is inert reference; the Canada note takes precedence.
+- Not converted: market valuations in `data/points-valuations.json` (USD cents), US issuer rules, US transfer-bonus data, and the sample outputs in some skills.
+
+## What still needs checking by you or on a live run
+
+1. **Seats.aero**: run one YYC search for Aeroplan (key or MCP). Confirm Canadian origins return results, whether `origin_airport=YYC,YEG,YVR` works, and which currency the taxes are in.
+2. **Duffel** (needs your key): one YYC search, check `total_currency`.
+3. **Ignav**: one search with `market: "CA"`, check `price.currency`.
+4. **Kiwi and Skiplagged MCP**: list their tools in your client and check for currency and market inputs.
+5. **Amex Canada**: confirm transfer ratios and any live bonuses at `membershiprewards.ca/aboutredeeming` before every transfer. The Canadian terms list Aeroplan, Flying Blue, British Airways, Cathay Pacific, Delta, Hilton, Marriott and ALL Accor. **WestJet Rewards is not on that list**, so Amex MR cannot be transferred to it.
+6. **TD**: whether the $100 TD Travel Credit is one-time (official terms) or annual (a secondary source), and the rate for "Pay Off Purchases".
+7. **Aeroplan**: award holds, how far ahead space opens, and any named price levels were not found on aircanada.com.
+8. **Amex Platinum lounge access** from 2027-01-01 (limited visits unless $20,000 annual spend, per the official page).

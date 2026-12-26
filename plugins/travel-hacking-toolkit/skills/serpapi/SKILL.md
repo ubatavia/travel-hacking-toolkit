@@ -7,6 +7,8 @@ api_key: SerpAPI
 license: MIT
 ---
 
+> **Canada:** pass `currency=CAD` (SerpAPI's currency list includes CAD) and `gl=ca`. SerpAPI's docs do not say what `gl=ca` changes, so check the returned currency and sanity-check one price.
+
 # SerpAPI Skill
 
 Scrape Google Flights, Google Hotels, and Google Travel Explore via SerpAPI. Provides cash flight prices (for Chase/Amex portal comparison), hotel pricing, and destination discovery.

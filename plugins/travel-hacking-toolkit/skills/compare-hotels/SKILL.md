@@ -6,6 +6,8 @@ summary: Unified hotel comparison across portals, metasearch, and Airbnb. FHR/Ed
 api_key: Uses individual skill keys
 ---
 
+> **Canada profile (this fork):** skip `chase-travel` and `ticketsatwork` (US portals) and treat `amex-travel` as US-only. Use Amex Platinum (Canada) benefits as listed in `data/canada-cards.json`. Report prices in CAD. See `docs/CANADA.md`.
+
 **Companion reference skills.** Load these for deeper context:
 - `hotel-chains` — branded property to loyalty program mapping
 - `premium-hotels` — FHR / THC / Chase Edit credits and stacking strategy

@@ -5,6 +5,8 @@ category: reference
 summary: CPP formula, floor/ceiling rules, surcharge-heavy programs to avoid, transfer bonus considerations, Chase Points Boost dynamics, opportunity cost.
 ---
 
+> **Canada:** cents-per-point figures here are US-market USD cents. For Amex MR (Canada) and TD Rewards use the `amex_membership_rewards_ca` and `td_rewards` entries in `data/points-valuations.json`. Compute cash value in CAD.
+
 # Points Valuations
 
 **Reference data:** `data/points-valuations.json`

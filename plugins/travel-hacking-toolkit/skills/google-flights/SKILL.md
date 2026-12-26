@@ -7,6 +7,8 @@ api_key: None (requires agent-browser)
 allowed-tools: Bash(agent-browser:*)
 ---
 
+> **Canada:** use `&gl=CA`. Confirm the currency shown on the page and say which it is.
+
 # Google Flights Search
 
 Search Google Flights via agent-browser to find flight prices, schedules, and availability.

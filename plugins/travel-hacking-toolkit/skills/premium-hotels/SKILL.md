@@ -6,6 +6,8 @@ summary: Search 4,659 Amex FHR/THC + Chase Edit hotels by city. Stacking opportu
 api_key: None (local data)
 ---
 
+> **Canada:** Amex Platinum (Canada) lists Fine Hotels + Resorts (average value $550 USD, $100 USD credit on 2-night stays) and The Hotel Collection ($100 USD credit). I found no $600/yr hotel credit on the Canadian page, and Chase Edit is US-only. Amounts are in USD on the official page. Verify at booking.
+
 # Premium Hotel Programs
 
 Search 4,659 premium hotel properties across three credit card programs. Find which hotels offer complimentary benefits, compare credits, and identify stacking opportunities where a hotel appears in multiple programs.

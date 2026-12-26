@@ -5,6 +5,8 @@ category: reference
 summary: The canonical multi-source search workflow. Source priority (Duffel > Ignav > Google Flights > others), market selection for international routes, source accuracy hierarchy, common failure modes.
 ---
 
+> **Canada profile (this fork):** home airport YYC; also search the alternates in `data/canada-airports.json`. Skip the US-only sources named below: `southwest`, `bilt`, `chase-travel`, `amex-travel`, `ticketsatwork`, `american-airlines`. Where this skill says to always run one of them, this note overrides it. Report prices in CAD. See `docs/CANADA.md`.
+
 # Flight Search Strategy
 
 ## Search ALL Sources for EVERY Flight Search

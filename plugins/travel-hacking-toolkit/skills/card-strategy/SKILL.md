@@ -6,6 +6,8 @@ summary: Card acquisition thinking partner. Redemption-first sequence, issuer ru
 api_key: None (local data)
 ---
 
+> **Canada:** issuer rules and bonuses here are US. Do not apply them to Canadian cards; no Canadian rules are verified in this repo.
+
 # Card Strategy
 
 `best-card-for-spend` answers which card to swipe. This skill answers the slower questions: which card to get next, whether an annual fee still earns its keep, and how two players sequence applications. A welcome bonus usually dwarfs a year of category earning, so acquisition often matters more than swipe optimization.

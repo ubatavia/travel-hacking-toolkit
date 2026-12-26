@@ -5,6 +5,8 @@ category: reference
 summary: Hard-won knowledge from real searches. The mandatory Seats.aero workflow, Southwest specifics, Companion Pass math, source accuracy, small-market caveats, Duffel limitations. Load before any award flight search.
 ---
 
+> **Canada profile (this fork):** home airport YYC; also search the alternates in `data/canada-airports.json`. Skip the US-only sources named below: `southwest`, `bilt`, `chase-travel`, `amex-travel`, `ticketsatwork`, `american-airlines`. Where this skill says to always run one of them, this note overrides it. Report prices in CAD. See `docs/CANADA.md`.
+
 # Lessons Learned
 
 Hard-won knowledge from actual searches. Reference these before making the same mistakes.

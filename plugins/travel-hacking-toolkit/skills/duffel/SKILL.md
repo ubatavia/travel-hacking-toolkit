@@ -6,6 +6,8 @@ summary: Primary cash prices. Real GDS per-fare-class data.
 api_key: Duffel
 ---
 
+> **Canada:** neither this skill nor the Duffel docs I could reach show a way to request CAD. Read `total_currency` on every offer and report it. Do not assume CAD; if it is USD, convert with a stated rate and date.
+
 # Duffel Flights
 
 Search for real-time flight offers across airlines via the [Duffel API](https://duffel.com/docs/api). Returns live pricing, cabin details, baggage info, and booking links. Supports one-way, round-trip, and multi-city searches.

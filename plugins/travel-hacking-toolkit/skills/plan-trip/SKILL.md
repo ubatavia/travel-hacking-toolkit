@@ -7,6 +7,8 @@ summary: Guided trip planner. The hero command for the toolkit.
 license: MIT
 ---
 
+> **Canada profile (this fork):** home airport YYC; also search the alternates in `data/canada-airports.json`. Skip the US-only sources named below: `southwest`, `bilt`, `chase-travel`, `amex-travel`, `ticketsatwork`, `american-airlines`. Where this skill says to always run one of them, this note overrides it. Report prices in CAD. See `docs/CANADA.md`.
+
 # Plan Trip Skill
 
 The user invoked this skill explicitly. Run a guided trip planning workflow that produces a concrete, opinionated recommendation with cents-per-point math, transfer paths, and a booking plan.

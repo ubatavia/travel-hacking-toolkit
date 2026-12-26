@@ -7,6 +7,8 @@ api_key: Seats.aero Pro/Partner (MCP free for 60 days)
 license: MIT
 ---
 
+> **Canada:** Seats.aero's published docs I could read do not list Canadian origin airports (such as YYC) or the currency of taxes, and I found no `max_fees` parameter in its reference. Test a YYC search first, read `TaxesCurrency` on every result (an empty value is unverified; the note below says USD), filter fees yourself, and leave out `transfer_partners` (no Canadian card codes).
+
 # Seats.aero Skill
 
 Search cached and live award flight availability across 27 mileage programs (including Frontier Miles, added April 2026). Find the cheapest award flights, compare programs, and get booking links.

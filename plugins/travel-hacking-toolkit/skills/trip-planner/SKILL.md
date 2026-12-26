@@ -6,6 +6,8 @@ summary: Full trip planning. Flights + hotels + points in one shot.
 api_key: Uses individual skill keys
 ---
 
+> **Canada profile (this fork):** home airport YYC; also search the alternates in `data/canada-airports.json`. Skip the US-only sources named below: `southwest`, `bilt`, `chase-travel`, `amex-travel`, `ticketsatwork`, `american-airlines`. Where this skill says to always run one of them, this note overrides it. Report prices in CAD. See `docs/CANADA.md`.
+
 **Companion reference skills.** Load these for deeper context:
 - `flight-search-strategy` — full search workflow and source priority
 - `lessons-learned` — Seats.aero workflow and common failure modes (load before any award search)

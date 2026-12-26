@@ -6,6 +6,8 @@ summary: Unified flight comparison across ALL sources in parallel. Auto-applies 
 api_key: Uses individual skill keys
 ---
 
+> **Canada profile (this fork):** home airport YYC; also search the alternates in `data/canada-airports.json`. Skip the US-only sources named below: `southwest`, `bilt`, `chase-travel`, `amex-travel`, `ticketsatwork`, `american-airlines`. Where this skill says to always run one of them, this note overrides it. Report prices in CAD. See `docs/CANADA.md`.
+
 # Compare Flights
 
 Search every available source for a route and present one unified comparison. Combines cash pricing, award availability, portal pay-with-points, and transfer partner optimization into a single table.

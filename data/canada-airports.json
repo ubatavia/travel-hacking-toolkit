@@ -1,0 +1,122 @@
+{
+  "_meta": {
+    "last_updated": "2026-12-25",
+    "description": "Canadian departure airports to search for best deals, with Calgary (YYC) as home. Distances are great-circle (straight-line) km computed from data/airport-coordinates.json, NOT driving or flying distance, and are only a rough guide for positioning cost. Airport names and coordinates come from the repo's own airport data; whether each airport has award or cash inventory on a given route is not verified.",
+    "verified": "IATA codes and Canadian country exist in data/airport-coordinates.json. Seats.aero coverage of these origins is UNVERIFIED (its docs do not list Canadian origins); test with a YYC search first."
+  },
+  "home": {
+    "iata": "YYC",
+    "city": "Calgary",
+    "straight_line_km_from_YYC": 0
+  },
+  "groups": {
+    "western_alternates": [
+      {
+        "iata": "YEG",
+        "city": "Edmonton",
+        "straight_line_km_from_YYC": 246
+      },
+      {
+        "iata": "YLW",
+        "city": "Kelowna",
+        "straight_line_km_from_YYC": 400
+      },
+      {
+        "iata": "YXC",
+        "city": "Cranbrook",
+        "straight_line_km_from_YYC": 209
+      },
+      {
+        "iata": "YVR",
+        "city": "Vancouver",
+        "straight_line_km_from_YYC": 686
+      },
+      {
+        "iata": "YXX",
+        "city": "Abbotsford",
+        "straight_line_km_from_YYC": 639
+      },
+      {
+        "iata": "YYJ",
+        "city": "Victoria",
+        "straight_line_km_from_YYC": 727
+      }
+    ],
+    "prairies": [
+      {
+        "iata": "YQR",
+        "city": "Regina",
+        "straight_line_km_from_YYC": 662
+      },
+      {
+        "iata": "YXE",
+        "city": "Saskatoon",
+        "straight_line_km_from_YYC": 518
+      },
+      {
+        "iata": "YWG",
+        "city": "Winnipeg",
+        "straight_line_km_from_YYC": 1191
+      }
+    ],
+    "central_east_gateways": [
+      {
+        "iata": "YYZ",
+        "city": "Toronto",
+        "straight_line_km_from_YYC": 2689
+      },
+      {
+        "iata": "YHM",
+        "city": "Hamilton",
+        "straight_line_km_from_YYC": 2696
+      },
+      {
+        "iata": "YKF",
+        "city": "Waterloo",
+        "straight_line_km_from_YYC": 2649
+      },
+      {
+        "iata": "YOW",
+        "city": "Ottawa",
+        "straight_line_km_from_YYC": 2879
+      },
+      {
+        "iata": "YUL",
+        "city": "Montreal",
+        "straight_line_km_from_YYC": 3006
+      },
+      {
+        "iata": "YQB",
+        "city": "Quebec",
+        "straight_line_km_from_YYC": 3105
+      },
+      {
+        "iata": "YHZ",
+        "city": "Halifax",
+        "straight_line_km_from_YYC": 3745
+      },
+      {
+        "iata": "YYT",
+        "city": "St. John's",
+        "straight_line_km_from_YYC": 4324
+      }
+    ]
+  },
+  "cross_border_optional": {
+    "default": "off",
+    "note": "Not Canadian airports. Only search when the user asks. Fares and taxes are in USD, you need passport and customs time, and an award booked from a US airport pays that airport's taxes. Rough straight-line distance from YYC is large; do not recommend without the user's say-so.",
+    "codes": [
+      "BLI",
+      "SEA",
+      "GEG",
+      "GTF",
+      "FCA"
+    ]
+  },
+  "search_rules": [
+    "Always search YYC first, then YEG and YVR as the standard alternates. Add the others when the destination or the price gap justifies a positioning trip.",
+    "Use one origin per search or the comma-delimited form the repo's seats-aero skill documents for origin_airport (e.g. 'YYC,YEG,YVR'); verify the comma form works on your first run.",
+    "A cheaper airport only wins if the saving beats the cost and risk of positioning: add a separate YYC-to-gateway ticket (cash or Aeroplan) and the risk of two unprotected tickets. State that comparison explicitly in CAD.",
+    "Compare in CAD. If a tool returns USD, say so and convert using a stated rate and date; never silently treat USD as CAD."
+  ]
+}

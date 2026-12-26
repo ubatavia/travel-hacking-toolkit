@@ -6,6 +6,8 @@ summary: Wallet-based card ranking for cash spend. Value first (cents back per d
 api_key: None (local data)
 ---
 
+> **Canada:** use `data/my-cards.canada.example.json` (copy it to `data/my-cards.local.json`).
+
 # Best Card for Spend
 
 The rest of the toolkit optimizes the burn side (redeeming points). This skill is the earn side. When the user is about to pay cash, which card returns the most value, and what else stacks on top.
