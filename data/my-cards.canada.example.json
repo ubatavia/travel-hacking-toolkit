@@ -1,0 +1,66 @@
+{
+  "_meta": {
+    "last_updated": "2026-12-08",
+    "staleness_days": 365,
+    "description": "Canadian wallet example for scripts/best-card.py: Amex Cobalt, Amex Platinum (Canada), TD First Class Travel Visa Infinite. Earn rates come from data/canada-cards.json. Copy to data/my-cards.local.json (gitignored).",
+    "reverify_after_days": 30,
+    "schema": {
+      "id": "Short handle for --spent-ytd ID=DOLLARS. Lowercase, no spaces.",
+      "name": "Display name.",
+      "points_program": "A key from data/points-valuations.json (credit_card_points, airline_miles or hotel_points), or 'cash' for cash back valued at 1 cent per point.",
+      "earn": "Points per dollar by category. Keys come from data/merchant-categories.json. Always set 'other' (the base rate). A missing category falls back to its parent (hotels to travel to other).",
+      "caps": "Optional, keyed like earn. {amount, period, after_rate, note}. period is calendar_year, cardmember_year, quarter or month. after_rate defaults to the card's 'other' rate. A plain string is shown as a note and not enforced.",
+      "portal_earn": "Optional. Rates that only apply when booking through an issuer travel portal. {portal_key: {category: rate}} with the same parent fallback, or {portal_key: rate} for every travel category. Used only with --via-portal.",
+      "last_verified": "ISO date you last checked the rates against the issuer's own page.",
+      "verified": "true only after that check. false prints a warning next to the card.",
+      "verified_source": "Where the rates came from."
+    }
+  },
+  "cards": [
+    {
+      "id": "amex-cobalt-ca",
+      "name": "American Express Cobalt Card (Canada)",
+      "points_program": "amex_membership_rewards_ca",
+      "earn": {
+        "dining": 5,
+        "streaming": 3,
+        "gas": 2,
+        "transit": 2,
+        "other": 1
+      },
+      "verified": true,
+      "verified_source": "https://www.americanexpress.com/ca/en/credit-cards/cobalt-card/ (read 2026-12-25; page undated except copyright 2026)",
+      "last_verified": "2026-12-25"
+    },
+    {
+      "id": "amex-platinum-ca",
+      "name": "The Platinum Card (Canada)",
+      "points_program": "amex_membership_rewards_ca",
+      "earn": {
+        "dining": 2,
+        "travel": 2,
+        "flights": 2,
+        "hotels": 2,
+        "other": 1
+      },
+      "verified": true,
+      "verified_source": "https://www.americanexpress.com/en-ca/charge-cards/the-platinum-card/ (read 2026-12-25; lounge count footnote 'As of 06/2026')",
+      "last_verified": "2026-12-25"
+    },
+    {
+      "id": "td-first-class-travel-vi",
+      "name": "TD First Class Travel Visa Infinite",
+      "points_program": "td_rewards",
+      "earn": {
+        "groceries": 6,
+        "dining": 6,
+        "transit": 6,
+        "streaming": 4,
+        "other": 2
+      },
+      "verified": true,
+      "verified_source": "https://www.td.com/content/dam/tdct/document/pdf/personal-banking/12282-td-rewards-ts-and-cs-e-v2-12-12-final-en.pdf and card page (card fee 'current as of September 1, 2026')",
+      "last_verified": "2026-12-25"
+    }
+  ]
+}

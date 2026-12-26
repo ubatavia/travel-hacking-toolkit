@@ -1,0 +1,63 @@
+{
+  "_meta": {
+    "last_updated": "2026-12-25",
+    "staleness_days": 90,
+    "description": "Canadian card facts for this fork's owner. Only values read on official Amex Canada / TD pages or terms are marked verified. Fees, earn rates and benefits change; re-verify before relying on them."
+  },
+  "cards": [
+    {
+      "id": "amex-cobalt-ca",
+      "name": "American Express Cobalt Card (Canada)",
+      "points_program": "amex_membership_rewards_ca",
+      "annual_fee_cad": "191.88 (15.99/month)",
+      "earn": {
+        "dining": 5,
+        "streaming": 3,
+        "gas": 2,
+        "transit": 2,
+        "other": 1
+      },
+      "earn_notes": "5x eats & drinks (eligible restaurants/food delivery in Canada); 3x streaming; 2x gas, transit and ride share; 1x everything else including groceries; +1 point on eligible hotel/car bookings via Amex Travel Online.",
+      "benefits_notes": "No lounge access, travel credit or hotel status listed on the official page. Has The Hotel Collection (2+ nights), travel coverage, Instacart credits through 2027-12-31.",
+      "foreign_fx_fee": "2.5%",
+      "verified": true,
+      "verified_source": "https://www.americanexpress.com/ca/en/credit-cards/cobalt-card/ (read 2026-12-25; page undated except copyright 2026)"
+    },
+    {
+      "id": "amex-platinum-ca",
+      "name": "The Platinum Card (Canada)",
+      "points_program": "amex_membership_rewards_ca",
+      "annual_fee_cad": "799",
+      "earn": {
+        "dining": 2,
+        "travel": 2,
+        "flights": 2,
+        "hotels": 2,
+        "other": 1
+      },
+      "earn_notes": "2x dining and food delivery in Canada; 2x travel (flights, hotels, tours); 1x everything else including groceries; +1 point on eligible hotel/car bookings via Amex Travel Online.",
+      "benefits_notes": "$200 annual travel credit; $200 annual dining credit; $100 NEXUS credit; Hilton Honors Gold, Marriott Bonvoy Gold Elite and ALL Accor Gold status; Fine Hotels + Resorts; The Hotel Collection. Lounge: Global Lounge Collection per official page; from 2027-01-01 the page says complimentary Plaza Premium / Priority Pass visits become limited, with unlimited access tied to $20,000 eligible annual spend. Re-verify lounge terms.",
+      "foreign_fx_fee": "2.5%",
+      "verified": true,
+      "verified_source": "https://www.americanexpress.com/en-ca/charge-cards/the-platinum-card/ (read 2026-12-25; lounge count footnote 'As of 06/2026')"
+    },
+    {
+      "id": "td-first-class-travel-vi",
+      "name": "TD First Class Travel Visa Infinite",
+      "points_program": "td_rewards",
+      "annual_fee_cad": "139",
+      "earn": {
+        "groceries": 6,
+        "dining": 6,
+        "transit": 6,
+        "streaming": 4,
+        "other": 2
+      },
+      "earn_notes": "8 TD Rewards points per $1 on travel booked through Expedia For TD; 6 per $1 groceries, dining, public transit (first $25,000/yr per category); 4 per $1 recurring bills and streaming/digital gaming/media (first $25,000/yr per category); 2 per $1 everything else. Earn tiers read from the card page summary (official, but the page text was truncated). The Expedia 8/6/4 ladder by card is confirmed in the official Terms table.",
+      "benefits_notes": "$100 TD Travel Credit: official Terms say ONE credit on the first eligible Expedia For TD purchase of $500+ (hotel/vacation package) with a $100 cap; a secondary source calls it annual. Treat as one-time until verified.",
+      "redemption": "Expedia For TD: 200 points = $1. Other options minimum 400 points = $1. No airline/hotel transfers.",
+      "verified": true,
+      "verified_source": "https://www.td.com/content/dam/tdct/document/pdf/personal-banking/12282-td-rewards-ts-and-cs-e-v2-12-12-final-en.pdf and card page (card fee 'current as of September 1, 2026')"
+    }
+  ]
+}

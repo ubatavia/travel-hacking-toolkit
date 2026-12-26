@@ -17,7 +17,7 @@ Finding the deal is half the battle. Telling the user how to actually book it is
 
 | Program | YQ Surcharge? | Typical fees/pp | Notes |
 |---------|--------------|-----------------|-------|
-| Aeroplan (Air Canada) | No | $50-100 | No YQ pass-through on Star Alliance partners. Low fees. Best for LH/LX/UA awards. |
+| Aeroplan (Air Canada) | No (Air Canada flights: official page says no airline surcharges) | Partner awards: flat $39/ticket booking fee (official aircanada.com, checked 2026-12-25; currency not stated, assume CAD) plus taxes and third-party fees | Taxes and airport fees vary by route; a Star Alliance partner can still carry its own taxes. Best for LH/LX/UA awards. Verify the all-in price at checkout. |
 | Flying Blue (AF/KLM) | Yes | ~$250-400/way economy, ~$489-600/way business, ex-CDG | AF passes full fuel surcharge; France adds heavy departure tax. Worst from Paris. |
 | United MileagePlus | No | $50-100 | No YQ on most partners. |
 | Virgin Atlantic | Yes (on VS metal) | Cabin-dependent: ~$150-300/way economy, ~$500-700/way Upper Class; low on Delta metal | Surcharges scale with cabin. Delta metal carries surcharges US↔UK specifically. |

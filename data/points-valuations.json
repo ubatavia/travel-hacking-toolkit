@@ -29,7 +29,8 @@
     "last_updated": "2026-11-05",
     "staleness_days": 45,
     "staleness_note": "TPG, UP, and OMAAT update monthly. VFTW updates less frequently. If last_updated is more than 45 days ago, re-fetch from source URLs and update.",
-    "methodology": "Each program has a 'floor' (conservative, min across sources) and 'ceiling' (optimistic, max across sources). Default to FLOOR for decision-making. A redemption that beats the ceiling is genuinely exceptional. A redemption below the floor is objectively poor. TPG systematically overvalues; VFTW/OMAAT are more conservative and more useful for 'should I burn points on this?' decisions. See: https://viewfromthewing.com/why-the-points-guy-systematically-overstates-the-value-of-miles/"
+    "methodology": "Each program has a 'floor' (conservative, min across sources) and 'ceiling' (optimistic, max across sources). Default to FLOOR for decision-making. A redemption that beats the ceiling is genuinely exceptional. A redemption below the floor is objectively poor. TPG systematically overvalues; VFTW/OMAAT are more conservative and more useful for 'should I burn points on this?' decisions. See: https://viewfromthewing.com/why-the-points-guy-systematically-overstates-the-value-of-miles/",
+    "canada_note": "Valuations are US market (USD cents) from US-focused sources, except the _ca / td_rewards entries which use official fixed redemption rates. Treat US valuations for Aeroplan etc. as approximate for Canadians and verify."
   },
   "credit_card_points": {
     "amex_membership_rewards": {
@@ -146,6 +147,20 @@
       "sources": {
         "tpg": 1.6
       }
+    },
+    "amex_membership_rewards_ca": {
+      "name": "Amex Membership Rewards (Canada)",
+      "floor": 1.0,
+      "ceiling": 1.0,
+      "sources": {},
+      "canada_note": "Floor/ceiling are the OFFICIAL fixed redemption of 1,000 points = $10 credit (1.0 cent per point, CAD) on most rewards; some are 1,000 = $7. Value via transfer (e.g. Aeroplan 1:1) is higher and depends on the redemption; compute it per award. The US-based market valuations elsewhere in this file are USD and are NOT verified for Canada."
+    },
+    "td_rewards": {
+      "name": "TD Rewards Points (Canada)",
+      "floor": 0.5,
+      "ceiling": 0.5,
+      "sources": {},
+      "canada_note": "Official: 200 points = $1 through Expedia For TD (0.5 cents/pt CAD). 'Other Redemption Options' are only guaranteed at a minimum of 400 points per $1 (0.25 cents/pt). No transfer partners, so no transfer upside."
     }
   },
   "airline_miles": {

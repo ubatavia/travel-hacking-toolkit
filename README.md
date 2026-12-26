@@ -1,5 +1,7 @@
 # Travel Hacking Toolkit
 
+> **Canada fork.** This fork targets Canadian points: Amex Cobalt and Platinum (Canada) Membership Rewards, and TD Rewards. Start with [docs/CANADA.md](docs/CANADA.md). Transfer ratios and card data in `data/` marked Canada come from official Amex Canada and TD documents (checked 2026-12-25). The US entries elsewhere in `data/` do not apply to Canadian accounts. The bank and airline login skills are US-only and are not recommended here.
+
 AI-powered travel hacking with points, miles, and award flights. Drop-in skills and MCP servers for [OpenCode](https://opencode.ai), [Claude Code](https://docs.anthropic.com/en/docs/claude-code), [Codex](https://openai.com/codex/), [Hermes Agent](https://github.com/NousResearch/hermes-agent), and [Google Antigravity](https://antigravity.google).
 
 Ask your AI to find you a 60,000-mile business class flight to Tokyo. It'll search award availability across 27 mileage programs, compare against cash prices, check your loyalty balances, and tell you the best play.
@@ -15,7 +17,7 @@ The easiest way to use the toolkit. Pick your tool:
 Inside Claude Code, run:
 
 ```
-/plugin marketplace add borski/travel-hacking-toolkit
+/plugin marketplace add ubatavia/travel-hacking-toolkit
 /plugin install travel-hacker@borski
 ```
 
@@ -28,7 +30,7 @@ To verify the install, run `/travel-hacker:getting-started` inside Claude Code. 
 In your terminal:
 
 ```bash
-codex plugin marketplace add borski/travel-hacking-toolkit
+codex plugin marketplace add ubatavia/travel-hacking-toolkit
 ```
 
 Then start Codex and the plugin appears in `/plugins`. Codex pulls the marketplace catalog from the repo (`.agents/plugins/marketplace.json`) and the plugin manifest from `plugins/travel-hacking-toolkit/.codex-plugin/plugin.json`, so the install is one command.
@@ -38,7 +40,7 @@ Then start Codex and the plugin appears in `/plugins`. Codex pulls the marketpla
 The repo root is also an [Agent Plugins v1](https://agent-plugins.org) package (`plugin.json` + `mcp.json` + `skills/`), which [Hermes Agent](https://github.com/NousResearch/hermes-agent) installs directly:
 
 ```bash
-hermes plugins install borski/travel-hacking-toolkit
+hermes plugins install ubatavia/travel-hacking-toolkit
 hermes plugins enable travel-hacker
 ```
 
@@ -47,7 +49,7 @@ That gives you the skills and the 6 free MCP servers. Portable plugins install d
 **Clone path.** Hermes loads repo-local skills from `.agents/skills` (already a symlink to `skills/`) once you trust the checkout:
 
 ```bash
-git clone https://github.com/borski/travel-hacking-toolkit.git
+git clone https://github.com/ubatavia/travel-hacking-toolkit.git
 cd travel-hacking-toolkit
 hermes skills trust
 hermes
@@ -70,7 +72,7 @@ mcp_servers:
 Works in the Antigravity App, CLI (`agy`), and IDE. In your terminal:
 
 ```bash
-agy plugin install https://github.com/borski/travel-hacking-toolkit
+agy plugin install https://github.com/ubatavia/travel-hacking-toolkit
 agy plugin list    # should show travel-hacker, enabled
 ```
 
@@ -107,13 +109,13 @@ To unlock award search and the rest of the toolkit, you need API keys set as env
 **macOS / Linux / WSL / Git Bash:**
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/borski/travel-hacking-toolkit/main/scripts/setup-keys.sh)
+bash <(curl -fsSL https://raw.githubusercontent.com/ubatavia/travel-hacking-toolkit/main/scripts/setup-keys.sh)
 ```
 
 **Windows (PowerShell):**
 
 ```powershell
-iwr https://raw.githubusercontent.com/borski/travel-hacking-toolkit/main/scripts/setup-keys.ps1 -OutFile $env:TEMP\setup-keys.ps1
+iwr https://raw.githubusercontent.com/ubatavia/travel-hacking-toolkit/main/scripts/setup-keys.ps1 -OutFile $env:TEMP\setup-keys.ps1
 powershell -NoProfile -ExecutionPolicy Bypass -File $env:TEMP\setup-keys.ps1
 Remove-Item $env:TEMP\setup-keys.ps1
 ```
@@ -164,7 +166,7 @@ The `--no-masking` flag is required because `op run`'s default output masking in
 OpenCode doesn't have a plugin format, so OpenCode users clone the repo. Antigravity users can clone instead of installing the plugin. Contributors who want to hack on the toolkit also clone.
 
 ```bash
-git clone https://github.com/borski/travel-hacking-toolkit.git
+git clone https://github.com/ubatavia/travel-hacking-toolkit.git
 cd travel-hacking-toolkit
 
 # macOS / Linux / WSL / Git Bash
